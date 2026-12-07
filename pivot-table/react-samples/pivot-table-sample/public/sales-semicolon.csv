@@ -1,0 +1,721 @@
+OrderId;OrderDate;Month;Customer;Region;Category;Product;Quantity;Sales
+1;2026-01-16;Jan;Granite Cycles;East;Bikes;Mountain Bike;4;6000
+2;2026-01-21;Jan;Alder Cycles;North;Bikes;Mountain Bike;4;6000
+3;2026-01-16;Jan;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";1;1200
+4;2026-01-08;Jan;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";1;1200
+5;2025-12-31;Jan;Elm Street Bikes;North;Clothing;Gloves;3;105
+6;2026-01-25;Jan;Birch Sports;South;Bikes;Mountain Bike;4;6000
+7;2026-01-07;Jan;Ashford Cycles;East;Clothing;Jersey;2;140
+8;2026-01-22;Jan;Fjord Gear;South;Bikes;Mountain Bike;4;6000
+9;2026-01-01;Jan;Cedar Outfitters;East;Clothing;Gloves;1;35
+10;2026-01-10;Jan;Delta Wheels;West;Clothing;Jersey;4;280
+11;2026-01-09;Jan;Cobalt Gear;North;Clothing;Jersey;4;280
+12;2026-01-26;Jan;Alder Cycles;North;Clothing;Gloves;1;35
+13;2026-01-04;Jan;Upland Sports;North;Bikes;Mountain Bike;3;4500
+14;2026-01-20;Jan;Cobalt Gear;North;Accessories;Lock;5;200
+15;2026-01-21;Jan;Kestrel Bikes;East;Accessories;Helmet;3;255
+16;2026-01-26;Jan;Redwood Rides;South;Accessories;Lock;4;160
+17;2026-01-02;Jan;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";1;1200
+18;2026-01-04;Jan;Brook Rides;West;Clothing;Gloves;1;35
+19;2026-01-25;Jan;Harbor Rides;West;Accessories;Lock;2;80
+20;2026-01-16;Jan;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";5;6000
+21;2026-01-14;Jan;Xenon Outdoor;West;Bikes;Mountain Bike;3;4500
+22;2026-01-26;Jan;Alder Cycles;North;Clothing;Gloves;5;175
+23;2026-01-25;Jan;Summit Cycles;East;Bikes;"Road Bike; Deluxe";5;6000
+24;2026-01-06;Jan;Granite Cycles;East;Accessories;Helmet;1;85
+25;2026-01-05;Jan;Upland Sports;North;Clothing;Gloves;3;105
+26;2026-01-22;Jan;Alder Cycles;North;Accessories;Helmet;5;425
+27;2026-01-23;Jan;Birch Sports;South;Bikes;Mountain Bike;4;6000
+28;2026-01-01;Jan;Birch Sports;South;Accessories;Lock;5;200
+29;2026-01-16;Jan;Juniper Trail;South;Bikes;"Road Bike; Deluxe";4;4800
+30;2026-01-04;Jan;Birch Sports;South;Bikes;Mountain Bike;2;3000
+31;2026-01-10;Jan;Yarrow Bikes;North;Accessories;Helmet;1;85
+32;2026-01-17;Jan;Delta Wheels;West;Clothing;Gloves;5;175
+33;2026-01-12;Jan;Quartz Gear;North;Accessories;Helmet;2;170
+34;2026-01-25;Jan;Birch Sports;South;Bikes;"Road Bike; Deluxe";1;1200
+35;2026-01-02;Jan;Alder Cycles;North;Clothing;Jersey;5;350
+36;2026-01-24;Jan;Alder Cycles;North;Bikes;Mountain Bike;2;3000
+37;2026-01-15;Jan;Alder Cycles;North;Bikes;Mountain Bike;1;1500
+38;2026-01-13;Jan;Kestrel Bikes;East;Clothing;Gloves;2;70
+39;2026-01-13;Jan;Kestrel Bikes;East;Clothing;Jersey;5;350
+40;2026-01-03;Jan;Elm Street Bikes;North;Accessories;Lock;4;160
+41;2026-01-03;Jan;Delta Wheels;West;Accessories;Helmet;3;255
+42;2026-01-12;Jan;Alder Cycles;North;Accessories;Helmet;1;85
+43;2026-01-07;Jan;Granite Cycles;East;Bikes;Mountain Bike;2;3000
+44;2026-01-02;Jan;Northwind Sports;South;Clothing;Jersey;2;140
+45;2026-01-23;Jan;Birch Sports;South;Clothing;Gloves;5;175
+46;2026-01-10;Jan;Pine Ridge Cycles;West;Bikes;Mountain Bike;2;3000
+47;2026-01-25;Jan;Dune Bikes;South;Accessories;Lock;2;80
+48;2026-01-21;Jan;Harbor Rides;West;Accessories;Helmet;3;255
+49;2026-01-04;Jan;Redwood Rides;South;Bikes;Mountain Bike;5;7500
+50;2026-01-03;Jan;Alder Cycles;North;Accessories;Helmet;1;85
+51;2026-01-18;Jan;Alder Cycles;North;Bikes;Mountain Bike;1;1500
+52;2026-01-01;Jan;Fjord Gear;South;Bikes;"Road Bike; Deluxe";3;3600
+53;2026-01-09;Jan;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";3;3600
+54;2026-01-23;Jan;Harbor Rides;West;Accessories;Lock;3;120
+55;2026-01-20;Jan;Elm Street Bikes;North;Accessories;Helmet;1;85
+56;2026-01-08;Jan;Tidewater Bikes;West;Clothing;Jersey;4;280
+57;2026-01-19;Jan;Quartz Gear;North;Clothing;Jersey;1;70
+58;2026-01-26;Jan;Orchard Bikes;East;Accessories;Lock;1;40
+59;2026-01-15;Jan;Harbor Rides;West;Accessories;Lock;3;120
+60;2026-01-10;Jan;Pine Ridge Cycles;West;Clothing;Gloves;2;70
+61;2026-02-26;Feb;Quartz Gear;North;Clothing;Gloves;1;36
+62;2026-02-25;Feb;Juniper Trail;South;Bikes;Mountain Bike;2;3120
+63;2026-02-25;Feb;Kestrel Bikes;East;Clothing;Gloves;5;182
+64;2026-02-18;Feb;Zephyr Sports;South;Bikes;Mountain Bike;2;3120
+65;2026-02-11;Feb;Alder Cycles;North;Accessories;Helmet;4;354
+66;2026-02-18;Feb;Valley Wheels;South;Bikes;Mountain Bike;1;1560
+67;2026-02-13;Feb;Willow Cycles;East;Clothing;Jersey;2;146
+68;2026-02-21;Feb;Alder Cycles;North;Accessories;Lock;1;42
+69;2026-02-25;Feb;Iris Sports;North;Accessories;Lock;3;125
+70;2026-02-25;Feb;Delta Wheels;West;Accessories;Helmet;5;442
+71;2026-02-26;Feb;Xenon Outdoor;West;Accessories;Lock;5;208
+72;2026-02-15;Feb;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";1;1248
+73;2026-02-03;Feb;Birch Sports;South;Bikes;"Road Bike; Deluxe";3;3744
+74;2026-02-15;Feb;Juniper Trail;South;Bikes;"Road Bike; Deluxe";5;6240
+75;2026-02-04;Feb;Elm Street Bikes;North;Accessories;Lock;1;42
+76;2026-02-22;Feb;Kestrel Bikes;East;Accessories;Lock;5;208
+77;2026-02-07;Feb;Elm Street Bikes;North;Accessories;Helmet;5;442
+78;2026-02-05;Feb;Elm Street Bikes;North;Accessories;Helmet;3;265
+79;2026-02-02;Feb;Lakeside Cycles;West;Accessories;Helmet;1;88
+80;2026-02-06;Feb;Iris Sports;North;Accessories;Lock;2;83
+81;2026-02-01;Feb;Brook Rides;West;Accessories;Lock;4;166
+82;2026-02-02;Feb;Lakeside Cycles;West;Accessories;Lock;1;42
+83;2026-02-13;Feb;Granite Cycles;East;Clothing;Gloves;4;146
+84;2026-02-23;Feb;Alder Cycles;North;Clothing;Jersey;4;291
+85;2026-02-04;Feb;Quartz Gear;North;Clothing;Gloves;4;146
+86;2026-02-18;Feb;Birch Sports;South;Bikes;Mountain Bike;1;1560
+87;2026-02-13;Feb;Zephyr Sports;South;Bikes;Mountain Bike;3;4680
+88;2026-02-10;Feb;Fjord Gear;South;Bikes;"Road Bike; Deluxe";5;6240
+89;2026-02-06;Feb;Elm Street Bikes;North;Accessories;Helmet;2;177
+90;2026-02-04;Feb;Iris Sports;North;Accessories;Helmet;4;354
+91;2026-02-11;Feb;Fjord Gear;South;Clothing;Gloves;5;182
+92;2026-02-09;Feb;Alder Cycles;North;Clothing;Gloves;5;182
+93;2026-02-11;Feb;Lakeside Cycles;West;Accessories;Helmet;1;88
+94;2026-02-08;Feb;Pine Ridge Cycles;West;Clothing;Jersey;4;291
+95;2026-02-08;Feb;Dune Bikes;South;Accessories;Helmet;2;177
+96;2026-02-22;Feb;Alder Cycles;North;Accessories;Lock;3;125
+97;2026-02-01;Feb;Quartz Gear;North;Clothing;Jersey;2;146
+98;2026-02-13;Feb;Elm Street Bikes;North;Accessories;Helmet;2;177
+99;2026-02-06;Feb;Redwood Rides;South;Bikes;"Road Bike; Deluxe";3;3744
+100;2026-02-01;Feb;Valley Wheels;South;Bikes;Mountain Bike;2;3120
+101;2026-02-19;Feb;Alder Cycles;North;Bikes;Mountain Bike;1;1560
+102;2026-02-25;Feb;Willow Cycles;East;Bikes;"Road Bike; Deluxe";5;6240
+103;2026-02-04;Feb;Alder Cycles;North;Accessories;Helmet;1;88
+104;2026-02-02;Feb;Quartz Gear;North;Clothing;Jersey;4;291
+105;2026-02-12;Feb;Dune Bikes;South;Bikes;Mountain Bike;1;1560
+106;2026-02-12;Feb;Redwood Rides;South;Clothing;Gloves;3;109
+107;2026-02-11;Feb;Valley Wheels;South;Accessories;Helmet;4;354
+108;2026-02-02;Feb;Xenon Outdoor;West;Accessories;Lock;2;83
+109;2026-02-14;Feb;Maple Outdoor;North;Clothing;Gloves;2;73
+110;2026-02-22;Feb;Xenon Outdoor;West;Accessories;Helmet;1;88
+111;2026-02-11;Feb;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";1;1248
+112;2026-02-23;Feb;Alder Cycles;North;Clothing;Jersey;2;146
+113;2026-02-08;Feb;Upland Sports;North;Clothing;Gloves;4;146
+114;2026-02-21;Feb;Elm Street Bikes;North;Clothing;Jersey;3;218
+115;2026-02-05;Feb;Delta Wheels;West;Clothing;Gloves;5;182
+116;2026-02-25;Feb;Elm Street Bikes;North;Bikes;Mountain Bike;5;7800
+117;2026-02-25;Feb;Cedar Outfitters;East;Bikes;Mountain Bike;1;1560
+118;2026-02-05;Feb;Valley Wheels;South;Bikes;Mountain Bike;2;3120
+119;2026-02-10;Feb;Harbor Rides;West;Accessories;Helmet;2;177
+120;2026-02-13;Feb;Fjord Gear;South;Bikes;Mountain Bike;5;7800
+121;2026-03-16;Mar;Elm Street Bikes;North;Accessories;Helmet;1;92
+122;2026-03-24;Mar;Pine Ridge Cycles;West;Accessories;Lock;5;216
+123;2026-03-05;Mar;Iris Sports;North;Bikes;"Road Bike; Deluxe";3;3888
+124;2026-03-11;Mar;Alder Cycles;North;Clothing;Gloves;1;38
+125;2026-03-02;Mar;Birch Sports;South;Clothing;Gloves;1;38
+126;2026-03-11;Mar;Xenon Outdoor;West;Clothing;Jersey;3;227
+127;2026-03-20;Mar;Tidewater Bikes;West;Accessories;Lock;3;130
+128;2026-03-13;Mar;Quartz Gear;North;Accessories;Helmet;4;367
+129;2026-03-10;Mar;Orchard Bikes;East;Accessories;Helmet;4;367
+130;2026-03-11;Mar;Quartz Gear;North;Clothing;Gloves;4;151
+131;2026-02-28;Mar;Quartz Gear;North;Clothing;Jersey;4;302
+132;2026-03-24;Mar;Kestrel Bikes;East;Bikes;Mountain Bike;4;6480
+133;2026-03-10;Mar;Elm Street Bikes;North;Clothing;Jersey;1;76
+134;2026-03-22;Mar;Delta Wheels;West;Bikes;"Road Bike; Deluxe";2;2592
+135;2026-03-23;Mar;Kestrel Bikes;East;Clothing;Jersey;3;227
+136;2026-03-13;Mar;Cobalt Gear;North;Bikes;Mountain Bike;2;3240
+137;2026-03-02;Mar;Ashford Cycles;East;Clothing;Jersey;3;227
+138;2026-03-22;Mar;Cedar Outfitters;East;Accessories;Helmet;4;367
+139;2026-03-04;Mar;Yarrow Bikes;North;Clothing;Gloves;4;151
+140;2026-03-05;Mar;Ashford Cycles;East;Accessories;Helmet;5;459
+141;2026-03-14;Mar;Delta Wheels;West;Bikes;Mountain Bike;5;8100
+142;2026-03-04;Mar;Zephyr Sports;South;Accessories;Lock;2;86
+143;2026-03-26;Mar;Alder Cycles;North;Accessories;Lock;2;86
+144;2026-03-18;Mar;Brook Rides;West;Bikes;"Road Bike; Deluxe";5;6480
+145;2026-03-25;Mar;Delta Wheels;West;Bikes;"Road Bike; Deluxe";4;5184
+146;2026-03-08;Mar;Birch Sports;South;Bikes;"Road Bike; Deluxe";3;3888
+147;2026-03-07;Mar;Fjord Gear;South;Bikes;"Road Bike; Deluxe";2;2592
+148;2026-03-25;Mar;Quartz Gear;North;Bikes;"Road Bike; Deluxe";5;6480
+149;2026-03-20;Mar;Northwind Sports;South;Accessories;Helmet;4;367
+150;2026-03-25;Mar;Dune Bikes;South;Bikes;Mountain Bike;2;3240
+151;2026-03-11;Mar;Lakeside Cycles;West;Bikes;Mountain Bike;2;3240
+152;2026-03-07;Mar;Birch Sports;South;Accessories;Lock;4;173
+153;2026-03-25;Mar;Cedar Outfitters;East;Accessories;Lock;1;43
+154;2026-03-05;Mar;Pine Ridge Cycles;West;Bikes;Mountain Bike;2;3240
+155;2026-03-02;Mar;Elm Street Bikes;North;Accessories;Lock;1;43
+156;2026-03-01;Mar;Alder Cycles;North;Clothing;Gloves;1;38
+157;2026-03-12;Mar;Northwind Sports;South;Bikes;"Road Bike; Deluxe";5;6480
+158;2026-03-25;Mar;Redwood Rides;South;Accessories;Helmet;5;459
+159;2026-03-06;Mar;Maple Outdoor;North;Accessories;Helmet;4;367
+160;2026-03-17;Mar;Alder Cycles;North;Accessories;Helmet;4;367
+161;2026-03-18;Mar;Cobalt Gear;North;Accessories;Lock;3;130
+162;2026-03-14;Mar;Iris Sports;North;Accessories;Helmet;5;459
+163;2026-03-16;Mar;Yarrow Bikes;North;Accessories;Lock;3;130
+164;2026-03-11;Mar;Cobalt Gear;North;Bikes;"Road Bike; Deluxe";1;1296
+165;2026-03-21;Mar;Xenon Outdoor;West;Bikes;Mountain Bike;4;6480
+166;2026-03-09;Mar;Ashford Cycles;East;Bikes;Mountain Bike;3;4860
+167;2026-03-07;Mar;Cedar Outfitters;East;Clothing;Gloves;4;151
+168;2026-03-19;Mar;Brook Rides;West;Clothing;Gloves;2;76
+169;2026-03-07;Mar;Alder Cycles;North;Accessories;Helmet;4;367
+170;2026-03-22;Mar;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";2;2592
+171;2026-02-28;Mar;Alder Cycles;North;Clothing;Jersey;1;76
+172;2026-03-13;Mar;Alder Cycles;North;Bikes;Mountain Bike;3;4860
+173;2026-03-10;Mar;Alder Cycles;North;Accessories;Helmet;2;184
+174;2026-03-04;Mar;Alder Cycles;North;Accessories;Helmet;3;275
+175;2026-03-19;Mar;Maple Outdoor;North;Clothing;Jersey;2;151
+176;2026-03-01;Mar;Alder Cycles;North;Bikes;"Road Bike; Deluxe";5;6480
+177;2026-03-14;Mar;Elm Street Bikes;North;Clothing;Jersey;2;151
+178;2026-03-06;Mar;Valley Wheels;South;Clothing;Gloves;5;189
+179;2026-03-11;Mar;Delta Wheels;West;Clothing;Jersey;4;302
+180;2026-03-01;Mar;Cedar Outfitters;East;Accessories;Lock;2;86
+181;2026-04-14;Apr;Cobalt Gear;North;Bikes;Mountain Bike;2;3360
+182;2026-04-21;Apr;Tidewater Bikes;West;Clothing;Gloves;5;196
+183;2026-04-11;Apr;Alder Cycles;North;Bikes;Mountain Bike;5;8400
+184;2026-04-12;Apr;Alder Cycles;North;Clothing;Gloves;1;39
+185;2026-04-17;Apr;Cedar Outfitters;East;Clothing;Jersey;2;157
+186;2026-04-13;Apr;Iris Sports;North;Accessories;Lock;5;224
+187;2026-04-01;Apr;Delta Wheels;West;Clothing;Jersey;5;392
+188;2026-04-10;Apr;Alder Cycles;North;Bikes;Mountain Bike;2;3360
+189;2026-04-15;Apr;Pine Ridge Cycles;West;Clothing;Gloves;3;118
+190;2026-03-31;Apr;Birch Sports;South;Accessories;Lock;4;179
+191;2026-04-03;Apr;Orchard Bikes;East;Clothing;Gloves;2;78
+192;2026-04-19;Apr;Summit Cycles;East;Clothing;Gloves;4;157
+193;2026-04-18;Apr;Pine Ridge Cycles;West;Accessories;Lock;5;224
+194;2026-04-06;Apr;Lakeside Cycles;West;Clothing;Jersey;1;78
+195;2026-04-06;Apr;Pine Ridge Cycles;West;Clothing;Gloves;3;118
+196;2026-04-11;Apr;Upland Sports;North;Clothing;Gloves;2;78
+197;2026-04-24;Apr;Birch Sports;South;Bikes;Mountain Bike;3;5040
+198;2026-04-05;Apr;Harbor Rides;West;Bikes;Mountain Bike;3;5040
+199;2026-04-10;Apr;Brook Rides;West;Accessories;Helmet;4;381
+200;2026-04-01;Apr;Harbor Rides;West;Bikes;"Road Bike; Deluxe";2;2688
+201;2026-04-12;Apr;Summit Cycles;East;Bikes;"Road Bike; Deluxe";1;1344
+202;2026-04-02;Apr;Summit Cycles;East;Accessories;Lock;3;134
+203;2026-03-31;Apr;Orchard Bikes;East;Accessories;Lock;5;224
+204;2026-03-31;Apr;Birch Sports;South;Clothing;Gloves;3;118
+205;2026-03-31;Apr;Kestrel Bikes;East;Accessories;Helmet;3;286
+206;2026-03-31;Apr;Juniper Trail;South;Bikes;Mountain Bike;3;5040
+207;2026-04-11;Apr;Fjord Gear;South;Accessories;Lock;3;134
+208;2026-04-23;Apr;Iris Sports;North;Accessories;Helmet;2;190
+209;2026-04-24;Apr;Summit Cycles;East;Clothing;Gloves;3;118
+210;2026-04-26;Apr;Birch Sports;South;Bikes;"Road Bike; Deluxe";5;6720
+211;2026-04-07;Apr;Northwind Sports;South;Bikes;Mountain Bike;2;3360
+212;2026-04-10;Apr;Brook Rides;West;Accessories;Lock;4;179
+213;2026-04-25;Apr;Juniper Trail;South;Clothing;Gloves;4;157
+214;2026-04-10;Apr;Harbor Rides;West;Clothing;Jersey;3;235
+215;2026-04-03;Apr;Granite Cycles;East;Bikes;"Road Bike; Deluxe";4;5376
+216;2026-04-15;Apr;Alder Cycles;North;Accessories;Lock;4;179
+217;2026-04-09;Apr;Redwood Rides;South;Accessories;Helmet;4;381
+218;2026-04-18;Apr;Zephyr Sports;South;Bikes;Mountain Bike;2;3360
+219;2026-04-11;Apr;Harbor Rides;West;Bikes;Mountain Bike;3;5040
+220;2026-04-20;Apr;Fjord Gear;South;Clothing;Gloves;1;39
+221;2026-04-22;Apr;Cedar Outfitters;East;Clothing;Jersey;3;235
+222;2026-04-20;Apr;Iris Sports;North;Bikes;Mountain Bike;2;3360
+223;2026-04-13;Apr;Valley Wheels;South;Bikes;Mountain Bike;5;8400
+224;2026-04-14;Apr;Quartz Gear;North;Clothing;Gloves;5;196
+225;2026-04-14;Apr;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";2;2688
+226;2026-04-03;Apr;Alder Cycles;North;Bikes;"Road Bike; Deluxe";5;6720
+227;2026-04-18;Apr;Juniper Trail;South;Bikes;Mountain Bike;5;8400
+228;2026-04-20;Apr;Birch Sports;South;Bikes;"Road Bike; Deluxe";3;4032
+229;2026-04-21;Apr;Alder Cycles;North;Clothing;Gloves;5;196
+230;2026-04-08;Apr;Ashford Cycles;East;Clothing;Gloves;2;78
+231;2026-04-11;Apr;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";3;4032
+232;2026-04-16;Apr;Birch Sports;South;Bikes;Mountain Bike;1;1680
+233;2026-04-18;Apr;Summit Cycles;East;Accessories;Helmet;4;381
+234;2026-03-31;Apr;Orchard Bikes;East;Clothing;Gloves;4;157
+235;2026-04-14;Apr;Kestrel Bikes;East;Accessories;Helmet;5;476
+236;2026-04-02;Apr;Yarrow Bikes;North;Bikes;Mountain Bike;1;1680
+237;2026-04-02;Apr;Iris Sports;North;Accessories;Lock;1;45
+238;2026-04-05;Apr;Alder Cycles;North;Clothing;Gloves;3;118
+239;2026-04-24;Apr;Ashford Cycles;East;Clothing;Jersey;2;157
+240;2026-04-04;Apr;Maple Outdoor;North;Bikes;Mountain Bike;3;5040
+241;2026-05-08;May;Cedar Outfitters;East;Clothing;Jersey;5;406
+242;2026-05-16;May;Yarrow Bikes;North;Clothing;Gloves;2;81
+243;2026-05-05;May;Lakeside Cycles;West;Accessories;Helmet;4;394
+244;2026-05-05;May;Brook Rides;West;Clothing;Jersey;3;244
+245;2026-05-25;May;Granite Cycles;East;Accessories;Lock;5;232
+246;2026-05-02;May;Birch Sports;South;Bikes;"Road Bike; Deluxe";1;1392
+247;2026-05-13;May;Brook Rides;West;Clothing;Gloves;4;162
+248;2026-05-07;May;Delta Wheels;West;Accessories;Lock;3;139
+249;2026-05-18;May;Orchard Bikes;East;Accessories;Lock;5;232
+250;2026-04-30;May;Cedar Outfitters;East;Accessories;Helmet;2;197
+251;2026-05-24;May;Harbor Rides;West;Clothing;Jersey;1;81
+252;2026-05-12;May;Xenon Outdoor;West;Bikes;Mountain Bike;1;1740
+253;2026-05-01;May;Elm Street Bikes;North;Clothing;Jersey;5;406
+254;2026-05-06;May;Northwind Sports;South;Clothing;Gloves;2;81
+255;2026-05-06;May;Alder Cycles;North;Clothing;Jersey;2;162
+256;2026-05-15;May;Redwood Rides;South;Clothing;Jersey;2;162
+257;2026-05-24;May;Juniper Trail;South;Bikes;Mountain Bike;3;5220
+258;2026-05-02;May;Tidewater Bikes;West;Accessories;Lock;2;93
+259;2026-05-18;May;Birch Sports;South;Bikes;"Road Bike; Deluxe";1;1392
+260;2026-05-23;May;Upland Sports;North;Bikes;Mountain Bike;5;8700
+261;2026-05-21;May;Alder Cycles;North;Bikes;Mountain Bike;2;3480
+262;2026-05-17;May;Birch Sports;South;Clothing;Gloves;5;203
+263;2026-05-04;May;Alder Cycles;North;Bikes;Mountain Bike;2;3480
+264;2026-05-12;May;Cedar Outfitters;East;Accessories;Helmet;2;197
+265;2026-05-22;May;Alder Cycles;North;Bikes;"Road Bike; Deluxe";3;4176
+266;2026-05-18;May;Granite Cycles;East;Bikes;"Road Bike; Deluxe";5;6960
+267;2026-05-12;May;Pine Ridge Cycles;West;Accessories;Helmet;2;197
+268;2026-05-16;May;Alder Cycles;North;Accessories;Helmet;2;197
+269;2026-05-05;May;Harbor Rides;West;Bikes;"Road Bike; Deluxe";4;5568
+270;2026-05-04;May;Juniper Trail;South;Accessories;Helmet;1;99
+271;2026-05-12;May;Willow Cycles;East;Clothing;Jersey;5;406
+272;2026-05-20;May;Upland Sports;North;Bikes;Mountain Bike;1;1740
+273;2026-05-05;May;Redwood Rides;South;Bikes;"Road Bike; Deluxe";5;6960
+274;2026-05-14;May;Alder Cycles;North;Clothing;Jersey;1;81
+275;2026-05-15;May;Cedar Outfitters;East;Clothing;Jersey;4;325
+276;2026-05-17;May;Alder Cycles;North;Accessories;Lock;3;139
+277;2026-05-02;May;Alder Cycles;North;Bikes;"Road Bike; Deluxe";5;6960
+278;2026-05-09;May;Alder Cycles;North;Clothing;Jersey;5;406
+279;2026-05-16;May;Brook Rides;West;Bikes;"Road Bike; Deluxe";1;1392
+280;2026-05-25;May;Elm Street Bikes;North;Accessories;Lock;3;139
+281;2026-05-11;May;Zephyr Sports;South;Clothing;Gloves;1;41
+282;2026-05-23;May;Ashford Cycles;East;Clothing;Jersey;3;244
+283;2026-05-25;May;Willow Cycles;East;Bikes;Mountain Bike;1;1740
+284;2026-05-08;May;Birch Sports;South;Clothing;Gloves;2;81
+285;2026-05-22;May;Alder Cycles;North;Bikes;Mountain Bike;4;6960
+286;2026-05-06;May;Iris Sports;North;Bikes;"Road Bike; Deluxe";4;5568
+287;2026-05-06;May;Alder Cycles;North;Clothing;Gloves;1;41
+288;2026-04-30;May;Yarrow Bikes;North;Accessories;Lock;4;186
+289;2026-05-15;May;Cedar Outfitters;East;Clothing;Jersey;4;325
+290;2026-05-04;May;Birch Sports;South;Accessories;Helmet;5;493
+291;2026-05-23;May;Fjord Gear;South;Clothing;Jersey;3;244
+292;2026-05-19;May;Alder Cycles;North;Clothing;Jersey;4;325
+293;2026-05-02;May;Alder Cycles;North;Clothing;Jersey;1;81
+294;2026-05-18;May;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";5;6960
+295;2026-05-07;May;Cedar Outfitters;East;Clothing;Jersey;5;406
+296;2026-05-09;May;Tidewater Bikes;West;Accessories;Lock;4;186
+297;2026-05-22;May;Birch Sports;South;Accessories;Helmet;2;197
+298;2026-05-02;May;Elm Street Bikes;North;Clothing;Gloves;3;122
+299;2026-05-13;May;Birch Sports;South;Accessories;Helmet;3;296
+300;2026-05-23;May;Cedar Outfitters;East;Clothing;Gloves;2;81
+301;2026-06-05;Jun;Brook Rides;West;Clothing;Jersey;4;336
+302;2026-06-07;Jun;Lakeside Cycles;West;Accessories;Lock;1;48
+303;2026-06-15;Jun;Fjord Gear;South;Accessories;Lock;4;192
+304;2026-06-08;Jun;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";4;5760
+305;2026-06-25;Jun;Lakeside Cycles;West;Clothing;Gloves;3;126
+306;2026-06-07;Jun;Yarrow Bikes;North;Accessories;Helmet;4;408
+307;2026-06-07;Jun;Willow Cycles;East;Bikes;"Road Bike; Deluxe";2;2880
+308;2026-06-15;Jun;Pine Ridge Cycles;West;Bikes;Mountain Bike;3;5400
+309;2026-06-23;Jun;Kestrel Bikes;East;Bikes;"Road Bike; Deluxe";2;2880
+310;2026-06-02;Jun;Birch Sports;South;Clothing;Jersey;3;252
+311;2026-06-07;Jun;Summit Cycles;East;Clothing;Gloves;4;168
+312;2026-06-15;Jun;Lakeside Cycles;West;Clothing;Jersey;4;336
+313;2026-06-18;Jun;Dune Bikes;South;Accessories;Lock;3;144
+314;2026-06-22;Jun;Cedar Outfitters;East;Accessories;Lock;5;240
+315;2026-06-14;Jun;Delta Wheels;West;Clothing;Jersey;2;168
+316;2026-06-18;Jun;Delta Wheels;West;Bikes;"Road Bike; Deluxe";4;5760
+317;2026-06-10;Jun;Pine Ridge Cycles;West;Bikes;"Road Bike; Deluxe";1;1440
+318;2026-06-02;Jun;Brook Rides;West;Clothing;Gloves;5;210
+319;2026-06-16;Jun;Alder Cycles;North;Bikes;"Road Bike; Deluxe";3;4320
+320;2026-06-18;Jun;Alder Cycles;North;Bikes;Mountain Bike;5;9000
+321;2026-06-25;Jun;Fjord Gear;South;Bikes;"Road Bike; Deluxe";2;2880
+322;2026-06-05;Jun;Juniper Trail;South;Clothing;Gloves;2;84
+323;2026-06-23;Jun;Elm Street Bikes;North;Clothing;Gloves;4;168
+324;2026-06-18;Jun;Granite Cycles;East;Accessories;Helmet;4;408
+325;2026-06-12;Jun;Upland Sports;North;Bikes;"Road Bike; Deluxe";2;2880
+326;2026-06-12;Jun;Birch Sports;South;Bikes;Mountain Bike;2;3600
+327;2026-06-22;Jun;Fjord Gear;South;Accessories;Helmet;1;102
+328;2026-06-05;Jun;Granite Cycles;East;Bikes;"Road Bike; Deluxe";1;1440
+329;2026-06-26;Jun;Alder Cycles;North;Accessories;Lock;3;144
+330;2026-06-23;Jun;Iris Sports;North;Accessories;Lock;4;192
+331;2026-06-18;Jun;Cedar Outfitters;East;Accessories;Helmet;4;408
+332;2026-06-25;Jun;Iris Sports;North;Accessories;Helmet;2;204
+333;2026-06-13;Jun;Alder Cycles;North;Accessories;Lock;2;96
+334;2026-06-16;Jun;Redwood Rides;South;Clothing;Gloves;3;126
+335;2026-06-06;Jun;Alder Cycles;North;Bikes;Mountain Bike;5;9000
+336;2026-05-31;Jun;Elm Street Bikes;North;Accessories;Helmet;2;204
+337;2026-06-03;Jun;Dune Bikes;South;Bikes;"Road Bike; Deluxe";5;7200
+338;2026-06-23;Jun;Kestrel Bikes;East;Bikes;"Road Bike; Deluxe";3;4320
+339;2026-06-09;Jun;Cedar Outfitters;East;Accessories;Helmet;3;306
+340;2026-06-07;Jun;Alder Cycles;North;Bikes;"Road Bike; Deluxe";2;2880
+341;2026-06-16;Jun;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";4;5760
+342;2026-06-11;Jun;Harbor Rides;West;Clothing;Jersey;3;252
+343;2026-06-04;Jun;Birch Sports;South;Bikes;"Road Bike; Deluxe";5;7200
+344;2026-06-15;Jun;Alder Cycles;North;Bikes;Mountain Bike;1;1800
+345;2026-06-18;Jun;Yarrow Bikes;North;Bikes;Mountain Bike;3;5400
+346;2026-06-26;Jun;Elm Street Bikes;North;Clothing;Jersey;5;420
+347;2026-06-14;Jun;Kestrel Bikes;East;Accessories;Lock;1;48
+348;2026-06-08;Jun;Maple Outdoor;North;Accessories;Lock;4;192
+349;2026-06-11;Jun;Valley Wheels;South;Accessories;Lock;3;144
+350;2026-06-12;Jun;Zephyr Sports;South;Bikes;Mountain Bike;4;7200
+351;2026-06-01;Jun;Birch Sports;South;Bikes;Mountain Bike;3;5400
+352;2026-06-16;Jun;Alder Cycles;North;Bikes;Mountain Bike;3;5400
+353;2026-06-02;Jun;Cedar Outfitters;East;Accessories;Lock;4;192
+354;2026-06-20;Jun;Granite Cycles;East;Clothing;Gloves;4;168
+355;2026-06-02;Jun;Alder Cycles;North;Clothing;Gloves;5;210
+356;2026-06-17;Jun;Juniper Trail;South;Bikes;"Road Bike; Deluxe";1;1440
+357;2026-06-21;Jun;Dune Bikes;South;Bikes;"Road Bike; Deluxe";1;1440
+358;2026-06-02;Jun;Granite Cycles;East;Accessories;Lock;5;240
+359;2026-06-21;Jun;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";2;2880
+360;2026-06-20;Jun;Elm Street Bikes;North;Accessories;Helmet;4;408
+361;2026-07-06;Jul;Redwood Rides;South;Clothing;Gloves;1;40
+362;2026-07-08;Jul;Quartz Gear;North;Accessories;Lock;4;182
+363;2026-07-03;Jul;Alder Cycles;North;Clothing;Jersey;3;239
+364;2026-07-23;Jul;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";3;4104
+365;2026-07-12;Jul;Elm Street Bikes;North;Bikes;Mountain Bike;2;3420
+366;2026-07-18;Jul;Granite Cycles;East;Clothing;Gloves;3;120
+367;2026-07-24;Jul;Xenon Outdoor;West;Clothing;Jersey;5;399
+368;2026-07-09;Jul;Granite Cycles;East;Accessories;Lock;2;91
+369;2026-07-19;Jul;Kestrel Bikes;East;Clothing;Jersey;4;319
+370;2026-07-21;Jul;Fjord Gear;South;Bikes;"Road Bike; Deluxe";4;5472
+371;2026-06-30;Jul;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1368
+372;2026-07-16;Jul;Harbor Rides;West;Bikes;Mountain Bike;1;1710
+373;2026-07-23;Jul;Cedar Outfitters;East;Bikes;Mountain Bike;5;8550
+374;2026-07-17;Jul;Alder Cycles;North;Clothing;Jersey;1;80
+375;2026-07-21;Jul;Alder Cycles;North;Bikes;"Road Bike; Deluxe";4;5472
+376;2026-07-26;Jul;Valley Wheels;South;Clothing;Jersey;1;80
+377;2026-07-07;Jul;Alder Cycles;North;Accessories;Helmet;5;484
+378;2026-07-17;Jul;Alder Cycles;North;Accessories;Helmet;5;484
+379;2026-07-17;Jul;Juniper Trail;South;Bikes;Mountain Bike;3;5130
+380;2026-07-09;Jul;Elm Street Bikes;North;Bikes;"Road Bike; Deluxe";2;2736
+381;2026-07-02;Jul;Birch Sports;South;Bikes;"Road Bike; Deluxe";1;1368
+382;2026-07-03;Jul;Birch Sports;South;Accessories;Helmet;4;388
+383;2026-07-05;Jul;Fjord Gear;South;Clothing;Jersey;1;80
+384;2026-07-23;Jul;Ashford Cycles;East;Clothing;Jersey;4;319
+385;2026-07-11;Jul;Fjord Gear;South;Clothing;Gloves;1;40
+386;2026-07-19;Jul;Zephyr Sports;South;Clothing;Jersey;2;160
+387;2026-07-04;Jul;Iris Sports;North;Clothing;Jersey;5;399
+388;2026-07-26;Jul;Summit Cycles;East;Clothing;Gloves;2;80
+389;2026-07-14;Jul;Kestrel Bikes;East;Clothing;Jersey;2;160
+390;2026-07-19;Jul;Alder Cycles;North;Bikes;"Road Bike; Deluxe";2;2736
+391;2026-07-03;Jul;Quartz Gear;North;Clothing;Jersey;2;160
+392;2026-07-05;Jul;Alder Cycles;North;Accessories;Lock;2;91
+393;2026-07-25;Jul;Alder Cycles;North;Accessories;Helmet;2;194
+394;2026-07-17;Jul;Harbor Rides;West;Bikes;"Road Bike; Deluxe";3;4104
+395;2026-07-19;Jul;Cedar Outfitters;East;Accessories;Lock;3;137
+396;2026-07-17;Jul;Pine Ridge Cycles;West;Clothing;Jersey;3;239
+397;2026-07-07;Jul;Delta Wheels;West;Bikes;Mountain Bike;1;1710
+398;2026-07-20;Jul;Granite Cycles;East;Clothing;Gloves;4;160
+399;2026-07-20;Jul;Alder Cycles;North;Accessories;Lock;4;182
+400;2026-06-30;Jul;Alder Cycles;North;Accessories;Lock;3;137
+401;2026-07-26;Jul;Redwood Rides;South;Bikes;"Road Bike; Deluxe";5;6840
+402;2026-07-24;Jul;Elm Street Bikes;North;Clothing;Jersey;5;399
+403;2026-07-11;Jul;Dune Bikes;South;Accessories;Helmet;4;388
+404;2026-06-30;Jul;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";2;2736
+405;2026-07-24;Jul;Pine Ridge Cycles;West;Clothing;Gloves;4;160
+406;2026-07-20;Jul;Alder Cycles;North;Bikes;Mountain Bike;4;6840
+407;2026-07-13;Jul;Cobalt Gear;North;Clothing;Gloves;4;160
+408;2026-07-18;Jul;Upland Sports;North;Accessories;Helmet;3;291
+409;2026-07-24;Jul;Alder Cycles;North;Bikes;Mountain Bike;2;3420
+410;2026-07-25;Jul;Summit Cycles;East;Accessories;Helmet;4;388
+411;2026-07-25;Jul;Birch Sports;South;Clothing;Gloves;5;199
+412;2026-07-05;Jul;Alder Cycles;North;Bikes;"Road Bike; Deluxe";4;5472
+413;2026-07-07;Jul;Brook Rides;West;Bikes;Mountain Bike;4;6840
+414;2026-07-19;Jul;Redwood Rides;South;Clothing;Jersey;1;80
+415;2026-07-24;Jul;Fjord Gear;South;Clothing;Jersey;1;80
+416;2026-07-07;Jul;Alder Cycles;North;Accessories;Helmet;5;484
+417;2026-07-12;Jul;Upland Sports;North;Clothing;Jersey;1;80
+418;2026-07-17;Jul;Birch Sports;South;Clothing;Jersey;2;160
+419;2026-07-19;Jul;Maple Outdoor;North;Bikes;Mountain Bike;1;1710
+420;2026-07-17;Jul;Delta Wheels;West;Bikes;Mountain Bike;3;5130
+421;2026-08-11;Aug;Birch Sports;South;Clothing;Gloves;2;83
+422;2026-08-25;Aug;Willow Cycles;East;Bikes;Mountain Bike;3;5310
+423;2026-08-16;Aug;Kestrel Bikes;East;Bikes;Mountain Bike;1;1770
+424;2026-08-09;Aug;Tidewater Bikes;West;Accessories;Lock;5;236
+425;2026-08-22;Aug;Xenon Outdoor;West;Accessories;Helmet;1;100
+426;2026-08-13;Aug;Birch Sports;South;Accessories;Lock;1;47
+427;2026-08-16;Aug;Alder Cycles;North;Clothing;Jersey;1;83
+428;2026-08-24;Aug;Quartz Gear;North;Accessories;Lock;2;94
+429;2026-08-15;Aug;Summit Cycles;East;Bikes;Mountain Bike;3;5310
+430;2026-08-18;Aug;Birch Sports;South;Accessories;Lock;1;47
+431;2026-08-01;Aug;Alder Cycles;North;Accessories;Lock;4;189
+432;2026-08-16;Aug;Birch Sports;South;Clothing;Jersey;5;413
+433;2026-08-18;Aug;Summit Cycles;East;Accessories;Helmet;2;201
+434;2026-08-04;Aug;Alder Cycles;North;Clothing;Gloves;4;165
+435;2026-08-22;Aug;Fjord Gear;South;Bikes;"Road Bike; Deluxe";1;1416
+436;2026-08-21;Aug;Iris Sports;North;Bikes;Mountain Bike;4;7080
+437;2026-08-01;Aug;Alder Cycles;North;Clothing;Gloves;3;124
+438;2026-08-15;Aug;Elm Street Bikes;North;Clothing;Gloves;2;83
+439;2026-08-16;Aug;Elm Street Bikes;North;Accessories;Lock;1;47
+440;2026-08-01;Aug;Delta Wheels;West;Clothing;Jersey;5;413
+441;2026-08-10;Aug;Ashford Cycles;East;Clothing;Gloves;5;207
+442;2026-08-07;Aug;Alder Cycles;North;Bikes;Mountain Bike;5;8850
+443;2026-08-21;Aug;Redwood Rides;South;Accessories;Helmet;3;301
+444;2026-07-31;Aug;Maple Outdoor;North;Accessories;Lock;3;142
+445;2026-08-01;Aug;Ashford Cycles;East;Accessories;Lock;3;142
+446;2026-08-19;Aug;Harbor Rides;West;Accessories;Helmet;4;401
+447;2026-08-15;Aug;Zephyr Sports;South;Clothing;Jersey;3;248
+448;2026-08-08;Aug;Delta Wheels;West;Clothing;Gloves;4;165
+449;2026-08-13;Aug;Yarrow Bikes;North;Accessories;Helmet;5;502
+450;2026-08-04;Aug;Delta Wheels;West;Accessories;Lock;3;142
+451;2026-08-22;Aug;Alder Cycles;North;Bikes;Mountain Bike;1;1770
+452;2026-08-16;Aug;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";2;2832
+453;2026-08-02;Aug;Elm Street Bikes;North;Clothing;Jersey;2;165
+454;2026-08-11;Aug;Redwood Rides;South;Accessories;Lock;1;47
+455;2026-08-22;Aug;Dune Bikes;South;Clothing;Gloves;3;124
+456;2026-08-06;Aug;Birch Sports;South;Clothing;Jersey;5;413
+457;2026-08-02;Aug;Birch Sports;South;Clothing;Jersey;1;83
+458;2026-08-06;Aug;Delta Wheels;West;Bikes;Mountain Bike;5;8850
+459;2026-07-31;Aug;Xenon Outdoor;West;Clothing;Jersey;2;165
+460;2026-08-24;Aug;Pine Ridge Cycles;West;Bikes;"Road Bike; Deluxe";4;5664
+461;2026-08-04;Aug;Delta Wheels;West;Accessories;Helmet;5;502
+462;2026-08-05;Aug;Brook Rides;West;Bikes;Mountain Bike;4;7080
+463;2026-08-03;Aug;Zephyr Sports;South;Clothing;Jersey;3;248
+464;2026-08-15;Aug;Yarrow Bikes;North;Accessories;Helmet;4;401
+465;2026-08-04;Aug;Cedar Outfitters;East;Clothing;Gloves;4;165
+466;2026-07-31;Aug;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";4;5664
+467;2026-08-13;Aug;Granite Cycles;East;Bikes;Mountain Bike;1;1770
+468;2026-08-18;Aug;Willow Cycles;East;Accessories;Lock;1;47
+469;2026-08-18;Aug;Birch Sports;South;Bikes;"Road Bike; Deluxe";4;5664
+470;2026-08-01;Aug;Cobalt Gear;North;Clothing;Jersey;5;413
+471;2026-08-13;Aug;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";4;5664
+472;2026-08-02;Aug;Yarrow Bikes;North;Accessories;Helmet;1;100
+473;2026-08-21;Aug;Elm Street Bikes;North;Clothing;Jersey;1;83
+474;2026-08-23;Aug;Birch Sports;South;Clothing;Gloves;5;207
+475;2026-08-11;Aug;Fjord Gear;South;Accessories;Lock;2;94
+476;2026-08-09;Aug;Orchard Bikes;East;Clothing;Jersey;5;413
+477;2026-08-22;Aug;Fjord Gear;South;Bikes;"Road Bike; Deluxe";1;1416
+478;2026-08-16;Aug;Zephyr Sports;South;Accessories;Helmet;4;401
+479;2026-08-22;Aug;Upland Sports;North;Bikes;Mountain Bike;1;1770
+480;2026-08-21;Aug;Granite Cycles;East;Accessories;Helmet;2;201
+481;2026-09-03;Sep;Tidewater Bikes;West;Clothing;Gloves;3;139
+482;2026-09-26;Sep;Harbor Rides;West;Accessories;Helmet;3;337
+483;2026-09-14;Sep;Alder Cycles;North;Bikes;"Road Bike; Deluxe";5;7920
+484;2026-09-10;Sep;Birch Sports;South;Clothing;Jersey;5;462
+485;2026-09-24;Sep;Fjord Gear;South;Accessories;Helmet;2;224
+486;2026-09-08;Sep;Elm Street Bikes;North;Bikes;Mountain Bike;3;5940
+487;2026-09-12;Sep;Fjord Gear;South;Bikes;"Road Bike; Deluxe";2;3168
+488;2026-09-20;Sep;Willow Cycles;East;Accessories;Lock;4;211
+489;2026-09-06;Sep;Granite Cycles;East;Clothing;Gloves;4;185
+490;2026-09-16;Sep;Alder Cycles;North;Bikes;"Road Bike; Deluxe";2;3168
+491;2026-09-19;Sep;Alder Cycles;North;Clothing;Jersey;4;370
+492;2026-09-03;Sep;Alder Cycles;North;Bikes;Mountain Bike;1;1980
+493;2026-09-10;Sep;Granite Cycles;East;Bikes;Mountain Bike;5;9900
+494;2026-09-16;Sep;Cobalt Gear;North;Bikes;"Road Bike; Deluxe";4;6336
+495;2026-09-08;Sep;Fjord Gear;South;Accessories;Helmet;2;224
+496;2026-09-05;Sep;Quartz Gear;North;Accessories;Lock;4;211
+497;2026-09-09;Sep;Quartz Gear;North;Accessories;Helmet;5;561
+498;2026-09-09;Sep;Iris Sports;North;Clothing;Gloves;1;46
+499;2026-09-13;Sep;Northwind Sports;South;Accessories;Lock;2;106
+500;2026-09-05;Sep;Granite Cycles;East;Accessories;Lock;5;264
+501;2026-09-23;Sep;Iris Sports;North;Accessories;Lock;2;106
+502;2026-09-05;Sep;Cedar Outfitters;East;Accessories;Helmet;2;224
+503;2026-09-08;Sep;Delta Wheels;West;Clothing;Gloves;1;46
+504;2026-09-09;Sep;Granite Cycles;East;Bikes;"Road Bike; Deluxe";2;3168
+505;2026-09-17;Sep;Alder Cycles;North;Clothing;Jersey;1;92
+506;2026-08-31;Sep;Birch Sports;South;Bikes;"Road Bike; Deluxe";1;1584
+507;2026-09-18;Sep;Redwood Rides;South;Bikes;Mountain Bike;5;9900
+508;2026-09-09;Sep;Kestrel Bikes;East;Bikes;Mountain Bike;4;7920
+509;2026-09-09;Sep;Granite Cycles;East;Bikes;Mountain Bike;1;1980
+510;2026-09-15;Sep;Alder Cycles;North;Bikes;Mountain Bike;2;3960
+511;2026-09-01;Sep;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";4;6336
+512;2026-09-09;Sep;Elm Street Bikes;North;Clothing;Gloves;2;92
+513;2026-09-01;Sep;Alder Cycles;North;Accessories;Lock;2;106
+514;2026-09-06;Sep;Summit Cycles;East;Bikes;Mountain Bike;5;9900
+515;2026-09-07;Sep;Delta Wheels;West;Bikes;Mountain Bike;2;3960
+516;2026-09-04;Sep;Granite Cycles;East;Clothing;Gloves;4;185
+517;2026-09-16;Sep;Alder Cycles;North;Bikes;"Road Bike; Deluxe";3;4752
+518;2026-09-02;Sep;Valley Wheels;South;Bikes;"Road Bike; Deluxe";1;1584
+519;2026-09-04;Sep;Yarrow Bikes;North;Accessories;Lock;1;53
+520;2026-09-25;Sep;Pine Ridge Cycles;West;Accessories;Lock;1;53
+521;2026-08-31;Sep;Delta Wheels;West;Clothing;Gloves;4;185
+522;2026-09-22;Sep;Lakeside Cycles;West;Bikes;"Road Bike; Deluxe";4;6336
+523;2026-09-23;Sep;Alder Cycles;North;Accessories;Lock;4;211
+524;2026-09-12;Sep;Alder Cycles;North;Clothing;Jersey;4;370
+525;2026-09-23;Sep;Valley Wheels;South;Clothing;Gloves;5;231
+526;2026-09-16;Sep;Delta Wheels;West;Clothing;Jersey;3;277
+527;2026-09-17;Sep;Dune Bikes;South;Clothing;Gloves;2;92
+528;2026-09-16;Sep;Yarrow Bikes;North;Clothing;Jersey;1;92
+529;2026-09-20;Sep;Alder Cycles;North;Accessories;Helmet;5;561
+530;2026-09-24;Sep;Summit Cycles;East;Clothing;Gloves;5;231
+531;2026-09-05;Sep;Xenon Outdoor;West;Bikes;Mountain Bike;3;5940
+532;2026-09-20;Sep;Summit Cycles;East;Clothing;Jersey;2;185
+533;2026-09-11;Sep;Alder Cycles;North;Bikes;Mountain Bike;3;5940
+534;2026-09-15;Sep;Fjord Gear;South;Clothing;Gloves;1;46
+535;2026-09-14;Sep;Harbor Rides;West;Clothing;Jersey;3;277
+536;2026-09-04;Sep;Kestrel Bikes;East;Bikes;Mountain Bike;5;9900
+537;2026-09-10;Sep;Granite Cycles;East;Clothing;Gloves;2;92
+538;2026-09-16;Sep;Harbor Rides;West;Clothing;Jersey;3;277
+539;2026-09-12;Sep;Alder Cycles;North;Bikes;"Road Bike; Deluxe";2;3168
+540;2026-09-24;Sep;Alder Cycles;North;Accessories;Helmet;2;224
+541;2026-10-08;Oct;Granite Cycles;East;Clothing;Gloves;2;95
+542;2026-10-08;Oct;Fjord Gear;South;Bikes;Mountain Bike;5;10200
+543;2026-10-03;Oct;Birch Sports;South;Accessories;Helmet;3;347
+544;2026-10-04;Oct;Alder Cycles;North;Bikes;Mountain Bike;2;4080
+545;2026-10-17;Oct;Iris Sports;North;Clothing;Gloves;5;238
+546;2026-10-22;Oct;Fjord Gear;South;Bikes;Mountain Bike;5;10200
+547;2026-10-15;Oct;Delta Wheels;West;Accessories;Lock;5;272
+548;2026-10-11;Oct;Valley Wheels;South;Bikes;"Road Bike; Deluxe";3;4896
+549;2026-10-16;Oct;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1632
+550;2026-10-06;Oct;Pine Ridge Cycles;West;Clothing;Jersey;3;286
+551;2026-10-15;Oct;Harbor Rides;West;Accessories;Helmet;5;578
+552;2026-10-11;Oct;Summit Cycles;East;Accessories;Lock;3;163
+553;2026-10-01;Oct;Northwind Sports;South;Bikes;"Road Bike; Deluxe";4;6528
+554;2026-10-25;Oct;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1632
+555;2026-10-04;Oct;Alder Cycles;North;Clothing;Gloves;4;190
+556;2026-10-03;Oct;Cobalt Gear;North;Accessories;Helmet;3;347
+557;2026-10-03;Oct;Alder Cycles;North;Bikes;Mountain Bike;1;2040
+558;2026-10-02;Oct;Granite Cycles;East;Clothing;Gloves;2;95
+559;2026-10-26;Oct;Lakeside Cycles;West;Accessories;Helmet;4;462
+560;2026-10-16;Oct;Alder Cycles;North;Clothing;Jersey;2;190
+561;2026-10-23;Oct;Alder Cycles;North;Clothing;Gloves;4;190
+562;2026-10-19;Oct;Summit Cycles;East;Accessories;Lock;1;54
+563;2026-10-08;Oct;Zephyr Sports;South;Bikes;"Road Bike; Deluxe";3;4896
+564;2026-10-15;Oct;Elm Street Bikes;North;Accessories;Helmet;4;462
+565;2026-09-30;Oct;Cedar Outfitters;East;Accessories;Lock;2;109
+566;2026-10-15;Oct;Birch Sports;South;Bikes;Mountain Bike;4;8160
+567;2026-10-09;Oct;Orchard Bikes;East;Clothing;Jersey;4;381
+568;2026-10-17;Oct;Upland Sports;North;Bikes;Mountain Bike;3;6120
+569;2026-10-19;Oct;Fjord Gear;South;Accessories;Helmet;2;231
+570;2026-10-24;Oct;Ashford Cycles;East;Bikes;"Road Bike; Deluxe";3;4896
+571;2026-10-10;Oct;Iris Sports;North;Bikes;"Road Bike; Deluxe";5;8160
+572;2026-10-17;Oct;Willow Cycles;East;Bikes;"Road Bike; Deluxe";5;8160
+573;2026-10-01;Oct;Northwind Sports;South;Bikes;"Road Bike; Deluxe";5;8160
+574;2026-10-03;Oct;Xenon Outdoor;West;Accessories;Lock;5;272
+575;2026-10-06;Oct;Alder Cycles;North;Clothing;Jersey;2;190
+576;2026-10-26;Oct;Birch Sports;South;Clothing;Gloves;3;143
+577;2026-10-19;Oct;Summit Cycles;East;Bikes;Mountain Bike;2;4080
+578;2026-10-07;Oct;Cedar Outfitters;East;Accessories;Lock;5;272
+579;2026-10-20;Oct;Maple Outdoor;North;Bikes;Mountain Bike;2;4080
+580;2026-10-25;Oct;Cedar Outfitters;East;Accessories;Lock;5;272
+581;2026-10-25;Oct;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";1;1632
+582;2026-10-06;Oct;Dune Bikes;South;Accessories;Helmet;4;462
+583;2026-10-17;Oct;Juniper Trail;South;Accessories;Lock;2;109
+584;2026-10-18;Oct;Elm Street Bikes;North;Bikes;Mountain Bike;1;2040
+585;2026-10-05;Oct;Alder Cycles;North;Accessories;Lock;3;163
+586;2026-10-22;Oct;Granite Cycles;East;Accessories;Lock;2;109
+587;2026-10-03;Oct;Juniper Trail;South;Clothing;Jersey;2;190
+588;2026-10-19;Oct;Summit Cycles;East;Accessories;Lock;1;54
+589;2026-10-08;Oct;Orchard Bikes;East;Clothing;Gloves;2;95
+590;2026-10-06;Oct;Zephyr Sports;South;Bikes;Mountain Bike;3;6120
+591;2026-10-17;Oct;Quartz Gear;North;Clothing;Jersey;5;476
+592;2026-10-26;Oct;Upland Sports;North;Clothing;Jersey;2;190
+593;2026-10-13;Oct;Alder Cycles;North;Clothing;Jersey;3;286
+594;2026-10-09;Oct;Yarrow Bikes;North;Bikes;"Road Bike; Deluxe";3;4896
+595;2026-10-06;Oct;Cobalt Gear;North;Accessories;Helmet;4;462
+596;2026-10-14;Oct;Cedar Outfitters;East;Clothing;Jersey;1;95
+597;2026-10-21;Oct;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1632
+598;2026-10-05;Oct;Alder Cycles;North;Clothing;Jersey;1;95
+599;2026-10-12;Oct;Alder Cycles;North;Clothing;Jersey;5;476
+600;2026-10-02;Oct;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1632
+601;2026-11-09;Nov;Maple Outdoor;North;Clothing;Gloves;4;196
+602;2026-11-21;Nov;Summit Cycles;East;Bikes;"Road Bike; Deluxe";2;3360
+603;2026-10-31;Nov;Valley Wheels;South;Bikes;Mountain Bike;3;6300
+604;2026-11-17;Nov;Redwood Rides;South;Accessories;Helmet;1;119
+605;2026-11-25;Nov;Alder Cycles;North;Accessories;Helmet;2;238
+606;2026-11-09;Nov;Upland Sports;North;Clothing;Gloves;3;147
+607;2026-11-16;Nov;Dune Bikes;South;Accessories;Lock;5;280
+608;2026-11-18;Nov;Cedar Outfitters;East;Accessories;Helmet;4;476
+609;2026-11-17;Nov;Fjord Gear;South;Bikes;"Road Bike; Deluxe";1;1680
+610;2026-11-09;Nov;Alder Cycles;North;Clothing;Gloves;3;147
+611;2026-11-10;Nov;Valley Wheels;South;Bikes;Mountain Bike;4;8400
+612;2026-11-12;Nov;Alder Cycles;North;Clothing;Gloves;1;49
+613;2026-11-04;Nov;Quartz Gear;North;Accessories;Helmet;4;476
+614;2026-11-04;Nov;Lakeside Cycles;West;Bikes;"Road Bike; Deluxe";1;1680
+615;2026-11-26;Nov;Summit Cycles;East;Clothing;Jersey;4;392
+616;2026-11-22;Nov;Birch Sports;South;Bikes;Mountain Bike;3;6300
+617;2026-11-21;Nov;Xenon Outdoor;West;Bikes;"Road Bike; Deluxe";5;8400
+618;2026-11-25;Nov;Alder Cycles;North;Accessories;Helmet;5;595
+619;2026-11-19;Nov;Cedar Outfitters;East;Bikes;Mountain Bike;4;8400
+620;2026-11-01;Nov;Upland Sports;North;Clothing;Gloves;1;49
+621;2026-11-21;Nov;Xenon Outdoor;West;Bikes;"Road Bike; Deluxe";3;5040
+622;2026-10-31;Nov;Alder Cycles;North;Clothing;Jersey;2;196
+623;2026-11-18;Nov;Alder Cycles;North;Clothing;Gloves;4;196
+624;2026-11-18;Nov;Brook Rides;West;Bikes;"Road Bike; Deluxe";1;1680
+625;2026-11-08;Nov;Alder Cycles;North;Accessories;Helmet;4;476
+626;2026-11-04;Nov;Elm Street Bikes;North;Accessories;Helmet;1;119
+627;2026-11-17;Nov;Fjord Gear;South;Bikes;Mountain Bike;3;6300
+628;2026-11-09;Nov;Delta Wheels;West;Accessories;Helmet;5;595
+629;2026-11-22;Nov;Alder Cycles;North;Accessories;Lock;2;112
+630;2026-11-23;Nov;Alder Cycles;North;Accessories;Helmet;5;595
+631;2026-11-05;Nov;Pine Ridge Cycles;West;Accessories;Helmet;4;476
+632;2026-11-15;Nov;Juniper Trail;South;Bikes;"Road Bike; Deluxe";1;1680
+633;2026-11-24;Nov;Granite Cycles;East;Bikes;Mountain Bike;4;8400
+634;2026-11-16;Nov;Elm Street Bikes;North;Bikes;Mountain Bike;3;6300
+635;2026-11-21;Nov;Alder Cycles;North;Bikes;Mountain Bike;5;10500
+636;2026-11-21;Nov;Cobalt Gear;North;Clothing;Jersey;4;392
+637;2026-11-17;Nov;Alder Cycles;North;Bikes;"Road Bike; Deluxe";5;8400
+638;2026-11-07;Nov;Kestrel Bikes;East;Bikes;Mountain Bike;5;10500
+639;2026-11-08;Nov;Elm Street Bikes;North;Bikes;Mountain Bike;2;4200
+640;2026-11-12;Nov;Quartz Gear;North;Clothing;Gloves;3;147
+641;2026-10-31;Nov;Alder Cycles;North;Accessories;Helmet;4;476
+642;2026-11-17;Nov;Upland Sports;North;Clothing;Jersey;2;196
+643;2026-11-23;Nov;Alder Cycles;North;Accessories;Lock;1;56
+644;2026-11-17;Nov;Xenon Outdoor;West;Accessories;Helmet;5;595
+645;2026-11-15;Nov;Alder Cycles;North;Clothing;Gloves;1;49
+646;2026-11-23;Nov;Cobalt Gear;North;Accessories;Helmet;3;357
+647;2026-11-01;Nov;Alder Cycles;North;Clothing;Jersey;4;392
+648;2026-11-04;Nov;Cedar Outfitters;East;Accessories;Helmet;3;357
+649;2026-11-19;Nov;Willow Cycles;East;Clothing;Gloves;4;196
+650;2026-11-18;Nov;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1680
+651;2026-11-07;Nov;Redwood Rides;South;Accessories;Helmet;1;119
+652;2026-11-21;Nov;Alder Cycles;North;Accessories;Lock;5;280
+653;2026-11-14;Nov;Alder Cycles;North;Accessories;Helmet;1;119
+654;2026-11-18;Nov;Birch Sports;South;Bikes;"Road Bike; Deluxe";3;5040
+655;2026-11-25;Nov;Alder Cycles;North;Bikes;"Road Bike; Deluxe";3;5040
+656;2026-11-11;Nov;Alder Cycles;North;Bikes;"Road Bike; Deluxe";1;1680
+657;2026-11-01;Nov;Alder Cycles;North;Clothing;Jersey;1;98
+658;2026-11-25;Nov;Valley Wheels;South;Bikes;"Road Bike; Deluxe";1;1680
+659;2026-11-24;Nov;Fjord Gear;South;Clothing;Gloves;5;245
+660;2026-11-21;Nov;Iris Sports;North;Accessories;Lock;5;280
+661;2026-12-15;Dec;Alder Cycles;North;Clothing;Gloves;1;50
+662;2026-12-20;Dec;Quartz Gear;North;Bikes;"Road Bike; Deluxe";2;3456
+663;2026-12-22;Dec;Orchard Bikes;East;Clothing;Gloves;5;252
+664;2026-12-07;Dec;Cedar Outfitters;East;Accessories;Helmet;4;490
+665;2026-12-09;Dec;Granite Cycles;East;Bikes;Mountain Bike;1;2160
+666;2026-12-13;Dec;Birch Sports;South;Bikes;"Road Bike; Deluxe";3;5184
+667;2026-12-16;Dec;Alder Cycles;North;Accessories;Helmet;3;367
+668;2026-12-03;Dec;Valley Wheels;South;Clothing;Jersey;1;101
+669;2026-12-20;Dec;Northwind Sports;South;Clothing;Jersey;2;202
+670;2026-12-05;Dec;Delta Wheels;West;Accessories;Lock;5;288
+671;2026-12-21;Dec;Fjord Gear;South;Clothing;Gloves;2;101
+672;2026-12-09;Dec;Valley Wheels;South;Bikes;Mountain Bike;2;4320
+673;2026-12-07;Dec;Granite Cycles;East;Bikes;Mountain Bike;4;8640
+674;2026-12-12;Dec;Ashford Cycles;East;Clothing;Jersey;3;302
+675;2026-12-18;Dec;Upland Sports;North;Clothing;Gloves;3;151
+676;2026-12-15;Dec;Kestrel Bikes;East;Clothing;Jersey;5;504
+677;2026-12-23;Dec;Cedar Outfitters;East;Bikes;"Road Bike; Deluxe";4;6912
+678;2026-12-11;Dec;Harbor Rides;West;Accessories;Helmet;1;122
+679;2026-12-20;Dec;Cedar Outfitters;East;Accessories;Helmet;2;245
+680;2026-12-11;Dec;Maple Outdoor;North;Accessories;Helmet;3;367
+681;2026-12-21;Dec;Alder Cycles;North;Clothing;Gloves;2;101
+682;2026-12-15;Dec;Alder Cycles;North;Bikes;Mountain Bike;5;10800
+683;2026-12-18;Dec;Redwood Rides;South;Accessories;Helmet;3;367
+684;2026-12-22;Dec;Valley Wheels;South;Accessories;Helmet;5;612
+685;2026-12-23;Dec;Juniper Trail;South;Accessories;Helmet;5;612
+686;2026-12-12;Dec;Redwood Rides;South;Clothing;Jersey;1;101
+687;2026-12-25;Dec;Summit Cycles;East;Bikes;"Road Bike; Deluxe";4;6912
+688;2026-12-22;Dec;Cedar Outfitters;East;Clothing;Gloves;3;151
+689;2026-12-02;Dec;Alder Cycles;North;Bikes;Mountain Bike;3;6480
+690;2026-12-26;Dec;Alder Cycles;North;Clothing;Jersey;3;302
+691;2026-12-05;Dec;Lakeside Cycles;West;Clothing;Gloves;4;202
+692;2026-12-20;Dec;Birch Sports;South;Clothing;Jersey;4;403
+693;2026-12-26;Dec;Alder Cycles;North;Accessories;Lock;5;288
+694;2026-12-07;Dec;Alder Cycles;North;Clothing;Gloves;4;202
+695;2026-12-07;Dec;Alder Cycles;North;Bikes;Mountain Bike;3;6480
+696;2026-12-23;Dec;Birch Sports;South;Clothing;Jersey;4;403
+697;2026-12-07;Dec;Delta Wheels;West;Clothing;Gloves;5;252
+698;2026-12-26;Dec;Birch Sports;South;Clothing;Gloves;2;101
+699;2026-12-11;Dec;Orchard Bikes;East;Accessories;Helmet;5;612
+700;2026-12-26;Dec;Alder Cycles;North;Accessories;Helmet;5;612
+701;2026-12-11;Dec;Redwood Rides;South;Clothing;Jersey;5;504
+702;2026-12-10;Dec;Orchard Bikes;East;Bikes;Mountain Bike;5;10800
+703;2026-12-13;Dec;Iris Sports;North;Clothing;Gloves;3;151
+704;2026-12-26;Dec;Juniper Trail;South;Accessories;Lock;1;58
+705;2026-12-05;Dec;Alder Cycles;North;Accessories;Helmet;1;122
+706;2026-12-03;Dec;Yarrow Bikes;North;Clothing;Gloves;3;151
+707;2026-12-21;Dec;Willow Cycles;East;Accessories;Lock;5;288
+708;2026-12-26;Dec;Quartz Gear;North;Bikes;Mountain Bike;2;4320
+709;2026-12-16;Dec;Alder Cycles;North;Clothing;Jersey;2;202
+710;2026-12-14;Dec;Valley Wheels;South;Bikes;"Road Bike; Deluxe";4;6912
+711;2026-12-23;Dec;Ashford Cycles;East;Bikes;Mountain Bike;5;10800
+712;2026-12-10;Dec;Alder Cycles;North;Accessories;Lock;4;230
+713;2026-12-11;Dec;Dune Bikes;South;Clothing;Jersey;4;403
+714;2026-12-17;Dec;Birch Sports;South;Clothing;Gloves;5;252
+715;2026-12-15;Dec;Zephyr Sports;South;Accessories;Lock;2;115
+716;2026-12-02;Dec;Redwood Rides;South;Bikes;"Road Bike; Deluxe";4;6912
+717;2026-12-19;Dec;Ashford Cycles;East;Clothing;Jersey;1;101
+718;2026-12-26;Dec;Birch Sports;South;Accessories;Helmet;3;367
+719;2026-12-22;Dec;Zephyr Sports;South;Clothing;Jersey;4;403
+720;2026-12-09;Dec;Cedar Outfitters;East;Accessories;Helmet;4;490
